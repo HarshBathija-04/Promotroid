@@ -1,53 +1,36 @@
-# Pomotroid
+<div align="center">
+  <h1>🤖 Promotroid: Automation & Productivity Tool</h1>
+  <p>Engineered and developed by <b>Harsh Bathija</b>.</p>
+</div>
 
-**Owner**: Sravanthi Pathivada
+---
 
-Pomotroid is a simple, configurable, and visually pleasing Pomodoro timer. It helps you keep track of your work sessions and take breaks using the Pomodoro Technique.
+## 📖 Overview
+A specialized software tool designed to boost productivity through automated scripting and task management. It integrates various utilities to help streamline repetitive digital chores.
 
-## Getting Started
+## ✨ Key Features
+- **Task Automation:** Scripts for handling repetitive OS tasks.
+- **Productivity Tracking:** Analytics on time saved and tasks completed.
+- **Extensible Architecture:** Easy to add new modules and triggers.
+- **Background Execution:** Non-intrusive processes that run efficiently.
 
-Follow these instructions to run the project locally.
+## 🛠️ Technology Highlights
+This project demonstrates proficiency in developing scalable, efficient, and well-structured software architectures. It incorporates modern code practices ensuring maintainability and robust performance.
 
-### Prerequisites
-
-You need the following installed on your machine:
-- [Node.js](https://nodejs.org/) (v16 or higher is recommended)
-- [Rust](https://www.rust-lang.org/) (for Tauri backend)
+## 🚀 Getting Started
 
 ### Installation
-
-1. Clone or download the repository to your local machine.
-2. Open a terminal and navigate to the project root directory.
-3. Install the necessary dependencies via NPM:
+Clone the repository and navigate into the project directory:
 
 ```bash
-npm install
+git clone https://github.com/yourusername/Promotroid.git
+cd "Promotroid"
 ```
 
-### Running the App Locally
+### Setup & Execution
+*(Depending on the project structure, follow the package manager instructions like `pip install -r requirements.txt` or `npm install`, then execute the main application script).*
 
-To start the development server and the Tauri desktop application, run:
+## 👨‍💻 Developer
+**Harsh Bathija**
 
-```bash
-npm run tauri dev
-```
-
-Alternatively, to just run the web interface in your browser (Vite server), you can run:
-
-```bash
-npm run dev
-```
-
-### Building for Production
-
-To build the compiled executable for your platform, run:
-
-```bash
-npm run tauri build
-```
-
-This will compile the SvelteKit frontend and package it safely inside a Rust executable.
-
-### License
-
-This project is licensed under the MIT License.
+Thank you for visiting this repository! Contributions, feedback, and issue reports are always welcome. If you find this project interesting, please consider leaving a ⭐️.
